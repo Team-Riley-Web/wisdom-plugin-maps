@@ -1,0 +1,50 @@
+# ToneGrid by the ToneGrid team (Christian Berlovan, Mickaël): a curated free plug-in (CURATION.md). Closed-source freeware; builds are the authors' own.
+format = 1
+id = "tonegrid"
+name = "ToneGrid"
+author = "ToneGrid team"
+category = "saturation"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://www.tonegrid.net/download/"
+site = "https://www.tonegrid.net"
+summary = "A whole guitar rig in one plug-in: pedals, NAM amp and cab captures, rack effects, presets and a tuner."
+formats = ["au", "standalone", "vst3"]
+plugin_ids = ["au:aumf:Tg47:TnGd", "vst3:ABCDEF019182FAEB546E476454673437"]
+stars = 0
+selected = "2026-12-01"
+
+[[downloads]]
+platform = "macos-arm64"
+version = "1.1.83"
+url = "https://github.com/tonegrid/tonegrid-downloads/releases/download/ToneGrid-Beta/ToneGrid-1.1.83-macOS-arm64.dmg"
+origin = "github-release"
+sha256 = "c3da4af12da301eed2c261c71991b3afbd8acfed07a158dbe28434a178872fff"
+size = 593974573
+archive = "dmg"
+install = "unpack"
+bundles = ["ToneGrid.component", "ToneGrid.vst3"]
+signed = "notarized"
+
+[[downloads]]
+platform = "macos-x86_64"
+version = "1.1.83"
+url = "https://github.com/tonegrid/tonegrid-downloads/releases/download/ToneGrid-Beta/ToneGrid-1.1.83-macOS-Intel-Legacy.dmg"
+origin = "github-release"
+sha256 = "1373120b3a013c89ad1828f326dd6415fff4f74ca55bea4ca93f7c9fc07f4de4"
+size = 624507304
+archive = "dmg"
+install = "unpack"
+bundles = ["ToneGrid.component", "ToneGrid.vst3"]
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "1.1.83"
+url = "https://github.com/tonegrid/tonegrid-downloads/releases/download/ToneGrid-Beta/ToneGrid-Setup-1.1.83.exe"
+origin = "github-release"
+sha256 = "8463bc9030e1b9438fc055c293f0640474fd73320e7022deaf97ec37e07fcd89"
+size = 519336128
+archive = "exe"
+install = "installer"
+signed = "not-checked"

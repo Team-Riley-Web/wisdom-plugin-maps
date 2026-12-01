@@ -1,12 +1,12 @@
 # Curation of the free plug-in catalog
 
-`catalog/` lists a small, curated set of free plug-ins a host can offer to install or obtain from their authors. It is deliberately not "every free plug-in": a few good ones per category.
+`catalog/` lists a small, curated set of free plug-ins, open-license or freeware, that a host can offer to install or obtain from their authors. It is deliberately not "every free plug-in": a few good ones per category.
 
 ## Selection rules
 
-A plug-in is listed when all of these hold, with open-source entries ranked by source repository stars (freeware has no star ranking):
+Free plug-ins are listed whether they are open-license or closed-source freeware (owner decision, 2026-12-01: free closed-source plug-ins are allowed by rule, not as an exception). A plug-in is listed when all of these hold, with open-source entries ranked by source repository stars (freeware has no star ranking, `stars = 0`):
 
-1. **Free to keep, not a trial.** Open-source licenses are recorded by SPDX id; freeware is clearly labeled as governed by the author's EULA.
+1. **Free to keep, not a trial.** Open-source licenses are recorded by SPDX id; freeware (`license_kind = "freeware"`) is clearly labeled as governed by the author's own terms.
 2. **Maintained**: a release within about the last 18 months.
 3. **Official builds for macOS and Windows x64** (VST3, AU and/or CLAP), published by the author:
    macOS universal or arm64 + x86_64.
@@ -17,8 +17,9 @@ A plug-in is listed when all of these hold, with open-source entries ranked by s
 5. **At most 5-10 per category** (instruments: synths, samplers, drums). A thin category is left
    thin rather than padded with stale plug-ins.
 
-Freeware is listed only from its official author page, with its terms and sign-up requirements
-shown honestly. Never list anything that only exists as a re-upload, or star-farmed "cracked suite" repositories.
+Freeware follows the same download rule as open source: the author's own official source (their
+site or their own GitHub release), pinned by size and SHA-256, or, when the author asks for an email
+or account first, their official page with its requirements shown honestly. Never list anything that only exists as a re-upload, or star-farmed "cracked suite" repositories.
 
 macOS signing is checked at selection and recorded per build (`signed`: `notarized`,
 `developer-id`, `unsigned` for ad-hoc signed official builds, which hosts load). Windows builds are
@@ -79,6 +80,7 @@ None qualifies yet. Airwindows Consolidated (De-esser) covers it.
 | [CHOW Tape Model](https://github.com/jatinchowdhury18/AnalogTapeModel) * | 1466 | GPL-3.0 | 2.11.4 | au, clap, standalone, vst3 | universal notarized |
 | [Homecorrupter](https://github.com/igorski/homecorrupter) | 66 | MIT | 1.2.0 | vst3 | universal developer-id |
 | [Krunch](https://github.com/hollance/krunch) | 56 | GPL-3.0 | 1.0.1 | au, vst3 | universal developer-id |
+| [ToneGrid](https://www.tonegrid.net) (freeware, added 2026-12-01) | – | Freeware (author's terms) | 1.1.83 | au, standalone, vst3 | arm64 notarized, x86_64 notarized |
 
 ### Pitch
 
