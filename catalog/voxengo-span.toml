@@ -1,0 +1,37 @@
+# SPAN by Voxengo (Aleksey Vaneev): a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "voxengo-span"
+name = "SPAN"
+author = "Voxengo"
+category = "utility"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://www.voxengo.com/product/span/"
+summary = "A real-time spectrum analyzer with peak and RMS level meters and correlation."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:4vo6:Vxng"]
+stars = 0
+selected = "2026-12-01"
+
+[[downloads]]
+platform = "macos-universal"
+version = "3.24"
+url = "https://www.voxengo.com/files/VoxengoSPAN_324_Mac_AU_AAX_VST_setup.dmg"
+origin = "official-site"
+sha256 = "82685deeac6060b72621516c7e524730345f06942ace2e32324cacd55f41c476"
+size = 36089508
+archive = "dmg"
+install = "unpack"
+bundles = ["SPAN.component", "SPAN.vst3"]
+signed = "developer-id"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "3.24"
+url = "https://www.voxengo.com/files/VoxengoSPAN_324_Win32_64_VST_VST3_AAX_setup.exe"
+origin = "official-site"
+sha256 = "dc62221a8f0784165ae0ff1482c6a96f9911b5dc9e6afeada67b3d46f4385ec2"
+size = 9278200
+archive = "exe"
+install = "installer"
+signed = "not-checked"

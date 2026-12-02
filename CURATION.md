@@ -36,6 +36,7 @@ Stars as reported by the GitHub API that day. `*` marks an exception (below).
 | [ZL Equalizer 2](https://github.com/ZL-Audio/ZLEqualizer) | 1080 | AGPL-3.0 | 1.4.2 | au, standalone, vst3 | arm64 unsigned, x86_64 unsigned |
 | [filtr](https://github.com/tiagolr/filtr) | 179 | AGPL-3.0 | 1.3.0 | au, vst3 | universal unsigned |
 | [ZL Spectrum Equalizer](https://github.com/ZL-Audio/ZLSpectrumEqualizer) | 91 | AGPL-3.0 | 0.1.2 | au, vst3 | arm64 unsigned, x86_64 unsigned |
+| [TDR Nova](https://www.tokyodawn.net/tdr-nova/) (freeware, added 2026-12-01) | – | Freeware (author's terms) | 2.2.3 | au, vst3 | universal notarized |
 
 ### Dynamics
 
@@ -46,6 +47,8 @@ Stars as reported by the GitHub API that day. `*` marks an exception (below).
 | [ZL Compressor](https://github.com/ZL-Audio/ZLCompressor) | 233 | AGPL-3.0 | 0.6.1 | au, standalone, vst3 | arm64 unsigned, x86_64 unsigned |
 | [Vocal Gate](https://github.com/dan-k-k/vocal-gate) | 69 | GPL-3.0 | 1.0.5 | au, vst3 | arm64 unsigned |
 | [ZL Limiter](https://github.com/ZL-Audio/ZLLimiter) | 32 | AGPL-3.0 | 0.1.0 | au, vst3 | arm64 unsigned, x86_64 unsigned |
+| [TDR Kotelnikov](https://www.tokyodawn.net/tdr-kotelnikov/) (freeware, added 2026-12-01) | – | Freeware (author's terms) | 1.6.7 | au, vst3 | universal notarized |
+| [DC1A](https://klanghelm.com/contents/products/DC1A.html) (freeware, added 2026-12-01) * | – | Freeware (author's terms) | 3.5.0 | au, vst3 | universal notarized |
 
 ### De-esser
 
@@ -59,6 +62,7 @@ Stars as reported by the GitHub API that day. `*` marks an exception (below).
 |---|---:|---|---|---|---|
 | [reevr](https://github.com/tiagolr/reevr) | 301 | GPL-3.0 | 1.4.0 | au, vst3 | universal unsigned |
 | [Room Reverb](https://github.com/cvde/RoomReverb) | 148 | GPL-3.0 | 1.4.1 | au, clap, vst3 | universal developer-id |
+| [Valhalla Supermassive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/) (freeware, added 2026-12-01) | – | Freeware (author's terms) | 6.0.1 | au, vst3 | universal notarized |
 
 ### Delay
 
@@ -66,10 +70,16 @@ Stars as reported by the GitHub API that day. `*` marks an exception (below).
 |---|---:|---|---|---|---|
 | [time12](https://github.com/tiagolr/time12) | 312 | GPL-3.0 | 1.2.3 | au, vst3 | universal unsigned |
 | [QDelay](https://github.com/tiagolr/qdelay) | 166 | GPL-3.0 | 1.2.3 | au, vst3 | universal unsigned |
+| [Valhalla Freq Echo](https://valhalladsp.com/shop/delay/valhalla-freq-echo/) (freeware, added 2026-12-01) * | – | Freeware (author's terms) | 1.2.8 (Windows 1.2.0) | au, vst3 | universal notarized |
 
 ### Modulation
 
-None qualifies yet. Airwindows Consolidated (De-esser) covers it.
+| Plug-in | Stars | Licence | Release | Formats | macOS build |
+|---|---:|---|---|---|---|
+| [Valhalla Space Modulator](https://valhalladsp.com/shop/modulation/valhalla-space-modulator/) (freeware, added 2026-12-01) * | – | Freeware (author's terms) | 1.2.8 (Windows 1.1.6) | au, vst3 | universal notarized |
+| [TAL-Chorus-LX](https://tal-software.com/products/tal-chorus-lx) (freeware, added 2026-12-01) * | – | Freeware (author's terms) | 1.6.3 | au, clap, vst3 | universal notarized |
+
+Airwindows Consolidated (De-esser) also covers it.
 
 
 ### Saturation / Amp
@@ -81,6 +91,7 @@ None qualifies yet. Airwindows Consolidated (De-esser) covers it.
 | [Homecorrupter](https://github.com/igorski/homecorrupter) | 66 | MIT | 1.2.0 | vst3 | universal developer-id |
 | [Krunch](https://github.com/hollance/krunch) | 56 | GPL-3.0 | 1.0.1 | au, vst3 | universal developer-id |
 | [ToneGrid](https://www.tonegrid.net) (freeware, added 2026-12-01) | – | Freeware (author's terms) | 1.1.83 | au, standalone, vst3 | arm64 notarized, x86_64 notarized |
+| [IVGI](https://klanghelm.com/contents/products/IVGI.html) (freeware, added 2026-12-01) * | – | Freeware (author's terms) | 2.5.0 | au, vst3 | universal notarized |
 
 ### Pitch
 
@@ -97,6 +108,8 @@ The freeware/author-page delivery code remains supported but is currently unused
 | [ZL Splitter](https://github.com/ZL-Audio/ZLSplitter) | 168 | AGPL-3.0 | 0.4.0 | au, vst3 | arm64 unsigned, x86_64 unsigned |
 | [PerceptoMap](https://github.com/hqrrr/PerceptoMap) | 83 | AGPL-3.0 | 0.18.2 | vst3 | arm64 unsigned, x86_64 unsigned |
 | [The Informer](https://github.com/valeriorlandini/theinformer) | 54 | GPL-3.0 | 0.4.0 | au, vst3 | x86_64 unsigned |
+| [Youlean Loudness Meter 2](https://youlean.co/youlean-loudness-meter/) (free edition) (freeware, added 2026-12-01) | – | Freeware (author's terms) | 2.5.15 | au, standalone, vst3 | universal notarized |
+| [SPAN](https://www.voxengo.com/product/span/) (freeware, added 2026-12-01) | – | Freeware (author's terms) | 3.24 | au, vst3 | universal developer-id (disk image notarized) |
 
 ### Instruments
 
@@ -126,7 +139,23 @@ The freeware/author-page delivery code remains supported but is currently unused
   plug-in is widely used; listed because its macOS installer is notarized and universal (Apple
   silicon and Intel) and Windows has an official 64-bit installer.
 
+## Exceptions (coordinator batch, 2026-12-01)
+
+These were asked for by name. Each is free and offered today on its maker's own download page
+with no sign-up, as a notarized universal macOS build and an official Windows x64 build, but its
+newest build is older than rule 2's 18 months:
+
+- **Valhalla Freq Echo** and **Valhalla Space Modulator**: macOS 1.2.8 (notarized 2022-12-08);
+  Windows 1.2.0 and 1.1.6.
+- **DC1A** and **IVGI** (Klanghelm): 3.5.0 and 2.5.0 (notarized 2023-01-13).
+- **TAL-Chorus-LX**: 1.6.3 (macOS installer notarized 2024-05-20).
+
 Checked and not listed:
+
+- **OrilRiver** (Denis Tihanov, coordinator batch 2026-12-01): its only download is on KVR
+  (`static.kvraudio.com`), which answers a direct download with a bot check, so a host can't fetch
+  it. The author has no site of their own. The release is 2.0.3 beta, development is suspended, and
+  no Apple silicon build is documented.
 
 - **Dragonfly Reverb** ("stable classic" candidate, 3.2.10, 2023-04): the binaries are universal,
   but the macOS installer is neither signed nor notarized, so it fails the condition for the
@@ -143,6 +172,10 @@ Checked and not listed:
   verified and opened for the user to click through; a host never runs one silently or with
   elevated rights. Archives with plain plug-in bundles (`install = "unpack"`) are copied into the
   per-user plug-in folders.
+- **Klanghelm** (DC1A, IVGI) and **TAL** (TAL-Chorus-LX) serve their current build at an
+  unversioned URL (Klanghelm's redirects to a short-lived signed link), so they are `rolling`, like
+  Airwindows Consolidated. Klanghelm's macOS zip holds a disk image with the pkg inside; that disk
+  image is the `installer` a host opens for the user.
 
 ## Refreshing the list
 

@@ -1,0 +1,41 @@
+# Valhalla Space Modulator by Valhalla DSP: a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "valhalla-spacemodulator"
+name = "Valhalla Space Modulator"
+author = "Valhalla DSP"
+category = "modulation"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://valhalladsp.com/demos-downloads/"
+site = "https://valhalladsp.com/shop/modulation/valhalla-space-modulator/"
+summary = "Flanging, chorus and doubling with a stereo spread, from subtle width to through-zero swirls."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:SpMd:oDin", "vst3:56535453704D6476616C68616C6C6173"]
+maps = ["valhalla-spacemodulator.toml"]
+stars = 0
+selected = "2026-12-01"
+exception = "Maintained: its newest builds are older than 18 months (macOS 1.2.8, notarized 2022-12-08; Windows 1.1.6). Listed on request (coordinator batch 2026-12-01): the maker still offers it on its download page as a notarized universal build."
+
+[[downloads]]
+platform = "macos-universal"
+version = "1.2.8"
+url = "https://valhallaproduction.s3.us-west-2.amazonaws.com/spacemod/ValhallaSpaceModulatorOSX_1_2_8.dmg"
+origin = "official-site"
+sha256 = "12033f7f35e97e6e06e3852e42f50caff17165bc6e79696d6837d61b34858598"
+size = 8905760
+archive = "dmg"
+install = "installer"
+installer = "ValhallaSpaceModulatorOSX.pkg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "1.1.6"
+url = "https://valhallaproduction.s3.us-west-2.amazonaws.com/spacemod/ValhallaSpaceModulatorWin_1_1_6v3.zip"
+origin = "official-site"
+sha256 = "d4f48ef188f9f9c8128b0ecda38b7cf6df3cc01028f50d65507ca78d1d5b6ae7"
+size = 2994548
+archive = "zip"
+install = "installer"
+installer = "ValhallaSpaceModulatorWin_1_1_6v3.exe"
+signed = "not-checked"

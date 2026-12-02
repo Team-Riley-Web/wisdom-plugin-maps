@@ -1,0 +1,42 @@
+# Valhalla Freq Echo by Valhalla DSP: a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "valhalla-freqecho"
+name = "Valhalla Freq Echo"
+author = "Valhalla DSP"
+category = "delay"
+also = ["modulation"]
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://valhalladsp.com/demos-downloads/"
+site = "https://valhalladsp.com/shop/delay/valhalla-freq-echo/"
+summary = "A frequency shifter fed into an analog-style echo, from subtle widening to wild feedback."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:FqEh:oDin", "vst3:5653544671456876616C68616C6C6166"]
+maps = ["valhalla-freqecho.toml"]
+stars = 0
+selected = "2026-12-01"
+exception = "Maintained: its newest builds are older than 18 months (macOS 1.2.8, notarized 2022-12-08; Windows 1.2.0). Listed on request (coordinator batch 2026-12-01): the maker still offers it on its download page as a notarized universal build."
+
+[[downloads]]
+platform = "macos-universal"
+version = "1.2.8"
+url = "https://valhallaproduction.s3.us-west-2.amazonaws.com/freqecho/ValhallaFreqEchoOSX_1_2_8.dmg"
+origin = "official-site"
+sha256 = "7e8681bd90fe7c1ef5b82a87c5d90bd1051980c256b0bd9424ea9cbfc53a9bdc"
+size = 7623617
+archive = "dmg"
+install = "installer"
+installer = "ValhallaFreqEchoOSX.pkg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "1.2.0"
+url = "https://valhallaproduction.s3.us-west-2.amazonaws.com/freqecho/ValhallaFreqEchoWin_V1_2_0.zip"
+origin = "official-site"
+sha256 = "c84a455e7efd88c7919bcd9e72ba2542d0099e8b905a4f4a34b0d9fb2537215b"
+size = 2958965
+archive = "zip"
+install = "installer"
+installer = "ValhallaFreqEchoWin_V1_2_0.exe"
+signed = "not-checked"

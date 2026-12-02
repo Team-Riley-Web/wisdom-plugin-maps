@@ -223,8 +223,8 @@
           },
           "installer": {
             "type": "string",
-            "pattern": "\\.(pkg|mpkg|exe|msi)$",
-            "description": "installer only, when the archive is a dmg or zip: the installer's path inside it."
+            "pattern": "\\.(pkg|mpkg|exe|msi|dmg)$",
+            "description": "installer only, when the archive is a dmg or zip: the installer's path inside it (a dmg inside a zip is opened for the user, who runs the installer in it)."
           },
           "signed": {
             "enum": [

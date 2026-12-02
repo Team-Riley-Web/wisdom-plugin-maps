@@ -1,0 +1,39 @@
+# Youlean Loudness Meter 2 (free edition) by Youlean: a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "youlean-loudness-meter"
+name = "Youlean Loudness Meter 2"
+author = "Youlean"
+category = "utility"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://youlean.co/download-youlean-loudness-meter/"
+site = "https://youlean.co/youlean-loudness-meter/"
+summary = "Loudness metering (LUFS short-term, integrated and range, true peak) with a history graph; the free edition, no sign-up."
+formats = ["au", "standalone", "vst3"]
+plugin_ids = ["au:aufx:urbY:gtuY"]
+stars = 0
+selected = "2026-12-01"
+
+[[downloads]]
+platform = "macos-universal"
+version = "2.5.15"
+url = "https://cdn.youlean.co/wp-content/uploads/2026/09/Youlean-Loudness-Meter-2-V2.5.15-macOS.dmg"
+origin = "official-site"
+sha256 = "0497a988c390e12ac4a7d71fe12aa11847af1787d972d40fc2ae03c25131eeab"
+size = 99391961
+archive = "dmg"
+install = "unpack"
+bundles = ["Manual Install (optional)/Youlean Loudness Meter 2.component", "Manual Install (optional)/Youlean Loudness Meter 2.vst3"]
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "2.5.15"
+url = "https://cdn.youlean.co/wp-content/uploads/2026/09/Youlean-Loudness-Meter-2-V2.5.15-Windows.zip"
+origin = "official-site"
+sha256 = "ad8b4eb2b6a8397961f053011ad44b348255c40cec28df4af0afb0b6d474757b"
+size = 69627504
+archive = "zip"
+install = "unpack"
+bundles = ["Youlean Loudness Meter 2 - V2.5.15 - Windows/Manual Install (optional)/vst3/64 bit/Youlean Loudness Meter 2.vst3"]
+signed = "not-checked"

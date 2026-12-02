@@ -1,0 +1,41 @@
+# DC1A by Klanghelm (Tony Frenzel): a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "klanghelm-dc1a"
+name = "DC1A"
+author = "Klanghelm"
+category = "dynamics"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://klanghelm.com/contents/products/DC1A.html"
+summary = "A two-knob character compressor: Input and Output, with optional deep, relaxed and dual-mono modes."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:DC13:KlHm"]
+stars = 0
+selected = "2026-12-01"
+exception = "Maintained: its newest build is older than 18 months (3.5.0, notarized 2023-01-13). Listed on request (coordinator batch 2026-12-01): the maker still offers it as a notarized universal build."
+
+[[downloads]]
+platform = "macos-universal"
+version = "3.5.0"
+url = "https://klanghelm.com/free/DC1A3dl.php?id=3"
+origin = "official-site"
+rolling = true
+sha256 = "562e58178091b283a689aeab188bd3a26d8a7896d4445edfe98ad5d96622ca12"
+size = 38326157
+archive = "zip"
+install = "installer"
+installer = "DC1A3.dmg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "3.5.0"
+url = "https://klanghelm.com/free/DC1A3dl.php?id=1"
+origin = "official-site"
+rolling = true
+sha256 = "f2897b986e1470f1c2c291d59e86f7f7dd5b6502ecac55f0ef5076fe89d274ac"
+size = 10299440
+archive = "zip"
+install = "installer"
+installer = "DC1A3-installer.exe"
+signed = "not-checked"

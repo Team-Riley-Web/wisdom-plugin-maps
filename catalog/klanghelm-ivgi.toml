@@ -1,0 +1,41 @@
+# IVGI by Klanghelm (Tony Frenzel): a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "klanghelm-ivgi"
+name = "IVGI"
+author = "Klanghelm"
+category = "saturation"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://klanghelm.com/contents/products/IVGI.html"
+summary = "Saturation and distortion from subtle analog colour to heavy drive, with an asymmetry and a response control."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:IVG2:KlHm"]
+stars = 0
+selected = "2026-12-01"
+exception = "Maintained: its newest build is older than 18 months (2.5.0, notarized 2023-01-13). Listed on request (coordinator batch 2026-12-01): the maker still offers it as a notarized universal build."
+
+[[downloads]]
+platform = "macos-universal"
+version = "2.5.0"
+url = "https://klanghelm.com/free/IVGI2dl.php?id=3"
+origin = "official-site"
+rolling = true
+sha256 = "318c6ea9b78f2c7f09d76680147cd04c42bc30748bbb55caa7b3be42e97e326f"
+size = 13781869
+archive = "zip"
+install = "installer"
+installer = "IVGI2.dmg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "2.5.0"
+url = "https://klanghelm.com/free/IVGI2dl.php?id=1"
+origin = "official-site"
+rolling = true
+sha256 = "66bb559932a16ec53517016129f86fbd4bd5a074b0342cd36186b3df25f2432f"
+size = 4700073
+archive = "zip"
+install = "installer"
+installer = "IVGI2-installer.exe"
+signed = "not-checked"

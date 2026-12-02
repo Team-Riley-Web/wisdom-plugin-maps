@@ -1,0 +1,39 @@
+# TDR Nova (free edition) by Tokyo Dawn Labs: a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "tdr-nova"
+name = "TDR Nova"
+author = "Tokyo Dawn Labs"
+category = "eq"
+also = ["dynamics"]
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://www.tokyodawn.net/tdr-nova/"
+summary = "A parallel dynamic EQ: four bands that cut or boost only when the signal crosses a threshold."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:Td5a:Tdrl"]
+stars = 0
+selected = "2026-12-01"
+
+[[downloads]]
+platform = "macos-universal"
+version = "2.2.3"
+url = "https://www.tokyodawn.net/labs/Nova/2.2.3/TDR%20Nova.zip"
+origin = "official-site"
+sha256 = "85d3b0409260f0211c8fe4fdb0c5ff7e9a2249808a21fe0d21abd1ebc636e12d"
+size = 27043108
+archive = "zip"
+install = "installer"
+installer = "TDR Nova.pkg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "2.2.3"
+url = "https://www.tokyodawn.net/labs/Nova/2.2.3/TDR%20Nova%20%28no%20installer%29.zip"
+origin = "official-site"
+sha256 = "9bb52d042bd95dd85456da66316347a00d865d9d3f6652333e1a2bc195cb8907"
+size = 18361796
+archive = "zip"
+install = "unpack"
+bundles = ["TDR Nova (no installer)/VST3/x64/TDR Nova.vst3"]
+signed = "not-checked"

@@ -1,0 +1,41 @@
+# TAL-Chorus-LX by TAL Software: a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "tal-chorus-lx"
+name = "TAL-Chorus-LX"
+author = "TAL Software"
+category = "modulation"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://tal-software.com/products/tal-chorus-lx"
+summary = "The chorus of a classic 1980s polysynth, with its two modes and a stereo width control."
+formats = ["au", "clap", "vst3"]
+plugin_ids = ["au:aufx:cHL1:TOGU", "vst3:56535463484C3174616C2D63686F7275"]
+stars = 0
+selected = "2026-12-01"
+exception = "Maintained: its newest build is older than 18 months (1.6.3, macOS installer notarized 2024-05-20). Listed on request (coordinator batch 2026-12-01): the maker still offers it as a notarized universal build."
+
+[[downloads]]
+platform = "macos-universal"
+version = "1.6.3"
+url = "https://tal-software.com/downloads/plugins/TAL-Chorus-LX-installer_macos.zip"
+origin = "official-site"
+rolling = true
+sha256 = "36c0a0ef3fdaa35c86b48c1adab0d1a66032080d73f7276b9c69a5faa99ef3ca"
+size = 11789160
+archive = "zip"
+install = "installer"
+installer = "TAL-Chorus-LX-installer.pkg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "1.6.3"
+url = "https://tal-software.com/downloads/plugins/install_TAL-Chorus-LX.zip"
+origin = "official-site"
+rolling = true
+sha256 = "5ab8f7f1c7a61e312a778b0478f0ab0dcede1ebd49aa67bde184307ae7afdbaa"
+size = 8668420
+archive = "zip"
+install = "unpack"
+bundles = ["TAL-Chorus-LX.clap", "TAL-Chorus-LX.vst3"]
+signed = "not-checked"

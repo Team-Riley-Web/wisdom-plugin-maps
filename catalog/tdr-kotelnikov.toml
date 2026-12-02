@@ -1,0 +1,38 @@
+# TDR Kotelnikov (free edition) by Tokyo Dawn Labs: a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "tdr-kotelnikov"
+name = "TDR Kotelnikov"
+author = "Tokyo Dawn Labs"
+category = "dynamics"
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://www.tokyodawn.net/tdr-kotelnikov/"
+summary = "A clean, transparent wideband compressor for the mix bus and for mastering."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:Td96:Tdrl"]
+stars = 0
+selected = "2026-12-01"
+
+[[downloads]]
+platform = "macos-universal"
+version = "1.6.7"
+url = "https://www.tokyodawn.net/labs/Kotelnikov/1.6.7/TDR%20Kotelnikov.zip"
+origin = "official-site"
+sha256 = "59e580a260fb66db6f608b92434c9cf9e426eb83734995b5d4633930783389da"
+size = 25033721
+archive = "zip"
+install = "installer"
+installer = "TDR Kotelnikov.pkg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "1.6.7"
+url = "https://www.tokyodawn.net/labs/Kotelnikov/1.6.7/TDR%20Kotelnikov%20%28no%20installer%29.zip"
+origin = "official-site"
+sha256 = "dfc2d3ad466352ab9efe63841f6051b33097e717ed822e3ff5e9321276bf18f4"
+size = 17668143
+archive = "zip"
+install = "unpack"
+bundles = ["TDR Kotelnikov (no installer)/VST3/x64/TDR Kotelnikov.vst3"]
+signed = "not-checked"

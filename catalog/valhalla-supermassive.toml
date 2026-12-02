@@ -1,0 +1,41 @@
+# Valhalla Supermassive by Valhalla DSP: a curated free plug-in (CURATION.md). Closed-source freeware; builds are the author's own.
+format = 1
+id = "valhalla-supermassive"
+name = "Valhalla Supermassive"
+author = "Valhalla DSP"
+category = "reverb"
+also = ["delay"]
+license = "Freeware (author's terms)"
+license_kind = "freeware"
+source = "https://valhalladsp.com/demos-downloads/"
+site = "https://valhalladsp.com/shop/reverb/valhalla-supermassive/"
+summary = "Huge reverbs and echoes, from lush halls to endless washes and harmonic delays."
+formats = ["au", "vst3"]
+plugin_ids = ["au:aufx:sMas:oDin", "vst3:565354734D617376616C68616C6C6173"]
+maps = ["valhalla-supermassive.toml"]
+stars = 0
+selected = "2026-12-01"
+
+[[downloads]]
+platform = "macos-universal"
+version = "6.0.1"
+url = "https://valhallaproduction.s3.us-west-2.amazonaws.com/supermassive/ValhallaSupermassiveOSX_6_0_1v2.dmg"
+origin = "official-site"
+sha256 = "a300c8b400c5dbfa5387b7300468afc06d21367ea9d5f5932099170d417ee8a8"
+size = 8389605
+archive = "dmg"
+install = "installer"
+installer = "ValhallaSupermassiveOSX.pkg"
+signed = "notarized"
+
+[[downloads]]
+platform = "windows-x86_64"
+version = "6.0.1"
+url = "https://valhallaproduction.s3.us-west-2.amazonaws.com/supermassive/ValhallaSupermassiveWin_V6_0_1.zip"
+origin = "official-site"
+sha256 = "60e39b3628c7f6e0fe5f0e5e5a34e96badcfa5a314b2e0621f5712c31d32c1a6"
+size = 3159342
+archive = "zip"
+install = "installer"
+installer = "ValhallaSupermassiveWin_V6_0_1.exe"
+signed = "not-checked"
